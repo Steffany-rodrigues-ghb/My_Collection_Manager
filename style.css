@@ -1,0 +1,160 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a; 
+    color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: #ff6600; 
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+/* Painel de estatísticas */
+#painel_estatisticas {
+    display: flex;
+    justify-content: space-around;
+    background-color: #2a2a2a;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#painel_estatisticas span {
+    color: #ff6600; 
+    font-size: 18px;
+}
+
+
+#secao_busca, #secao_formulario {
+    background-color: #2a2a2a;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 5px solid #ff6600;
+}
+
+input[type="text"], input[type="url"], select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    background-color: #3a3a3a;
+    border: 1px solid #555;
+    color: white;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+#botao_cadastrar {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+#botao_cadastrar:hover {
+    background-color: #e65c00;
+}
+
+#container_cards {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Estilo card */
+.card_ninja {
+    background-color: #222;
+    border: 2px solid #444;
+    border-radius: 10px;
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card_ninja img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.card_ninja h3 {
+    margin: 10px 0 5px 0;
+    font-size: 18px;
+}
+
+.card_ninja p {
+    margin: 5px 0 15px 0;
+    font-size: 14px;
+    color: #bbb;
+}
+
+/* Stts de Única ou Repetida */
+.status_repetido {
+    color: #ff4d4d;
+    font-size: 12px;
+}
+
+.status_unica {
+    color: #4da6ff;
+    font-size: 12px;
+}
+
+/* Botões de dentro do Card */
+.card_ninja button {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Botão de favorito */
+.card_ninja button:nth-of-type(1) {
+    background-color: #444;
+    color: #fff;
+}
+
+/* Botão de excluir */
+.card_ninja button:nth-of-type(2) {
+    background-color: #cc2424;
+    color: white;
+}
+
+.card_ninja button:nth-of-type(2):hover {
+    background-color: #991b1b;
+}
+
+
+.card_modificado {
+    border-color: #ffcc00; 
+    background-color: #2e2a14; 
+    box-shadow: 0 0 15px #ffcc00;
+    transform: scale(1.03); 
+}
